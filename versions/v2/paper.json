@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 63537,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "ae33e5e19fb594f2d99d84b0a8b2b3334f83aafd415dc832438b662af4085054",
+      "sha256": "ae33e5e19fb594f2d99d84b0a8b2b3334f83aafd415dc832438b662af4085054"
+    },
+    "source": {
+      "bytes": 6626,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "4c29da34dfcd044f22abb1546624e0dcbec26b9fa4ec51b1e4ea7a796b54ed96",
+      "sha256": "4c29da34dfcd044f22abb1546624e0dcbec26b9fa4ec51b1e4ea7a796b54ed96"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We refute the conjecture of Lee, Hhan, Cho and Kwon (arXiv:2507.17871v3, Supplemental Material Section 4, p. 18, after Eq. (87)) and determine the sharp colour threshold at failure probability epsilon = 2^(-t^(1+c)) for independently sampled uniform hyperedge occurrences. For fixed c > 0 and beta > 0 in their parameterization the threshold is asymptotic to t^(1+c)/(c log_2 t), compared with the conjectured O(t log_2 t) in the range beta > 1+c. Crowding at a single vertex and a greedy colouring bound give the same leading tail exponent.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "c92a690a73c08944bb000152d391fbf022464a65",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/c92a690a73c08944bb000152d391fbf022464a65/D5/S3/Combinatorics/Hypergraphs/LeeHhanChoKwonChromaticIndexTail.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 63537,
+      "sha256": "ae33e5e19fb594f2d99d84b0a8b2b3334f83aafd415dc832438b662af4085054",
+      "url": "/api/v1/collected-papers/lee-hhan-cho-kwon-2025-chromatic-index-tail/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-18T20:31:32.998176447Z",
+    "record": "lee-hhan-cho-kwon-2025-chromatic-index-tail",
+    "repository_name": "10.5281-zenodo.25321308-the-sharp-chromatic-index-tail-scale-for-the-conjecture-of-lee-hhan-cho-and",
+    "source": {
+      "bytes": 6626,
+      "sha256": "4c29da34dfcd044f22abb1546624e0dcbec26b9fa4ec51b1e4ea7a796b54ed96",
+      "url": "/api/v1/collected-papers/lee-hhan-cho-kwon-2025-chromatic-index-tail/files/source?version=2"
+    },
+    "title": "The sharp chromatic-index tail scale for the conjecture of Lee, Hhan, Cho and Kwon",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-18T20:31:32.998176447Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "lee-hhan-cho-kwon-2025-chromatic-index-tail"
+  }
+}

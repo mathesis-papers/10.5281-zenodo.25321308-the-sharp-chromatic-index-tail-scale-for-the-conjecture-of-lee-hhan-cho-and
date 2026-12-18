@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:lee-hhan-cho-kwon-2025-chromatic-index-tail:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "c92a690a73c08944bb000152d391fbf022464a65",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c92a690a73c08944bb000152d391fbf022464a65/D5/S3/Combinatorics/Hypergraphs/LeeHhanChoKwonChromaticIndexTail.lean"
+      },
+      "lineage": "collected:lee-hhan-cho-kwon-2025-chromatic-index-tail:s1",
+      "macros": {
+        "\\Prob": "\\mathbb P",
+        "\\eps": "\\varepsilon"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "lee-hhan-cho-kwon-2025-chromatic-index-tail",
+      "scope": "in_scope",
+      "statement": "Fix $c>0$, $\\beta>0$ and $a>0$. For the model in~\\eqref{eq:param}, as\n$t\\to\\infty$ through integers,\n\\begin{equation}\n \\lim_{t\\to\\infty}\\frac{-\\log_2\\Prob[\\chi'(H)>a t^{1+c}/\\ell]}\n {t^{1+c}}=ac.\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The sharp chromatic-index tail scale for the conjecture of Lee, Hhan, Cho and Kwon",
+      "toolchain": null,
+      "version": 2,
+      "work": "lee-hhan-cho-kwon-2025-chromatic-index-tail"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:lee-hhan-cho-kwon-2025-chromatic-index-tail:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c92a690a73c08944bb000152d391fbf022464a65",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c92a690a73c08944bb000152d391fbf022464a65/D5/S3/Combinatorics/Hypergraphs/LeeHhanChoKwonChromaticIndexTail.lean"
+      },
+      "lineage": "collected:lee-hhan-cho-kwon-2025-chromatic-index-tail:s2",
+      "macros": {
+        "\\Prob": "\\mathbb P",
+        "\\eps": "\\varepsilon"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "lee-hhan-cho-kwon-2025-chromatic-index-tail",
+      "scope": "in_scope",
+      "statement": "For every fixed $c>0$ and $\\beta>0$ let $Q(t)$ be the least nonnegative\ninteger $q$ for which $\\Prob[\\chi'(H)>q]<2^{-t^{1+c}}$ under~\\eqref{eq:param}.\nThen $Q(t)\\sim t^{1+c}/(c\\log_2t)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The sharp chromatic-index tail scale for the conjecture of Lee, Hhan, Cho and Kwon",
+      "toolchain": null,
+      "version": 2,
+      "work": "lee-hhan-cho-kwon-2025-chromatic-index-tail"
+    }
+  ]
+}

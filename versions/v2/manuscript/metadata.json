@@ -1,0 +1,23 @@
+{
+  "id": "lee-hhan-cho-kwon-2025-chromatic-index-tail",
+  "revision": 2,
+  "problem_ids": [
+    "lee-hhan-cho-kwon-2025-chromatic-index-tail"
+  ],
+  "topic": "The chromatic-index failure-probability conjecture of Lee, Hhan, Cho and Kwon",
+  "title": "The sharp chromatic-index tail scale for the conjecture of Lee, Hhan, Cho and Kwon",
+  "creators": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "abstract": "We refute the conjecture of Lee, Hhan, Cho and Kwon (arXiv:2507.17871v3, Supplemental Material Section 4, p. 18, after Eq. (87)) and determine the sharp colour threshold at failure probability epsilon = 2^(-t^(1+c)) for independently sampled uniform hyperedge occurrences. For fixed c > 0 and beta > 0 in their parameterization the threshold is asymptotic to t^(1+c)/(c log_2 t), compared with the conjectured O(t log_2 t) in the range beta > 1+c. Crowding at a single vertex and a greedy colouring bound give the same leading tail exponent.",
+  "summary": "At threshold a t^(1+c)/log_2 t the chromatic-index tail has negative base-two logarithm asymptotic to ac t^(1+c). The least integer threshold with tail below 2^(-t^(1+c)) is therefore asymptotic to t^(1+c)/(c log_2 t). The sharp asymptotics have written proofs; the pinned Lean declaration proves the original refutation.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/c92a690a73c08944bb000152d391fbf022464a65/D5/S3/Combinatorics/Hypergraphs/LeeHhanChoKwonChromaticIndexTail.lean"
+}

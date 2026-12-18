@@ -1,0 +1,184 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={The sharp chromatic-index tail scale for the conjecture of Lee, Hhan, Cho and Kwon},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Random uniform hypergraphs; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\eps}{\varepsilon}
+
+\title{The sharp chromatic-index tail scale for the conjecture of Lee, Hhan, Cho and Kwon}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{17 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We refute the conjecture of Lee, Hhan, Cho and Kwon (arXiv:2507.17871v3,
+Supplemental Material \S4, p.~18, after Eq.~(87)) and determine the sharp
+colour threshold at failure probability $\eps=2^{-t^{1+c}}$ for independently
+sampled uniform hyperedge occurrences. For fixed $c>0$ and $\beta>0$ in
+their parameterization the threshold is asymptotic to
+$t^{1+c}/(c\log_2 t)$, compared with the conjectured $O(t\log_2 t)$ in
+the range $\beta>1+c$. Crowding at a single vertex and a greedy
+colouring bound give the same leading tail exponent.
+\end{abstract}
+
+\section{The conjecture and the model}
+In the parallel execution of commuting gates, Lee, Hhan, Cho and Kwon
+\cite[Supplemental Material \S4]{LHCK} ask how many colours are needed to
+schedule independent random edge occurrences, with an exceptionally small
+probability of failure. Their conjecture after Eq.~(87) reads
+\begin{quote}
+``We conjecture that in this regime, $\chi'(H)$ is upper bounded by
+$O(t\log t)$ with a failure probability smaller than $\eps$.''
+\end{quote}
+Here the regime is $c>0$ and $\beta>1+c$. We establish a larger colour
+threshold and its leading constant for every fixed $c>0$ and $\beta>0$.
+
+For integers $1\le m\le k$ and $\alpha\ge0$, let $H(k,m,\alpha)$ consist
+of $\alpha$ independent uniform draws from the $m$-element subsets of
+$[k]=\{1,\ldots,k\}$. Each draw is a distinct occurrence, including when its
+subset coincides with another draw. The chromatic index $\chi'(H)$ is the
+least number of colours in an assignment giving intersecting occurrences
+different colours. It is the chromatic number of the graph whose vertices
+are occurrences and whose edges indicate nonempty intersection.
+
+Take integer $t\ge2$, put $\ell=\log_2t$, and set
+\begin{equation}\label{eq:param}
+ \eps=2^{-t^{1+c}},\qquad m=\lceil\ell\rceil,\qquad
+ k=\lceil 3(t^{1+c}+2\ell)\rceil,\qquad
+ \alpha=\lceil\beta t^{2+c}\rceil.
+\end{equation}
+These are the source parameters with ceilings for counts. The conjecture
+asks for an eventual bound $\Prob[\chi'(H)>Ct\ell]<\eps$ with $C$ fixed
+for each admissible $(c,\beta)$. The source starts with a greedy bound and
+a binomial vertex degree in Eqs.~(77)--(79). It invokes Kurauskas and
+Rybarczyk~\cite[Theorem~1.2]{KR} for a bound at a weaker confidence level
+in Eqs.~(82)--(87). At the smaller failure level $\eps$, the proof uses
+far tails of the vertex degree and of the number of occurrences
+intersecting one edge.
+
+\section{The tail exponent}
+\begin{theorem}\label{thm:main}
+Fix $c>0$, $\beta>0$ and $a>0$. For the model in~\eqref{eq:param}, as
+$t\to\infty$ through integers,
+\begin{equation}\label{eq:rate}
+ \lim_{t\to\infty}\frac{-\log_2\Prob[\chi'(H)>a t^{1+c}/\ell]}
+ {t^{1+c}}=ac.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Write $s=a t^{1+c}/\ell$ and $r=\lfloor s\rfloor$. For all sufficiently
+large $t$ we have $1\le r<r+1\le\alpha$. Fix a vertex of $H$. Its degree
+$D$ has the binomial distribution with parameters $\alpha$ and $p=m/k$,
+and its incident occurrences form a clique. For $j=r+1$, the event $D=j$
+therefore gives
+\begin{equation}\label{eq:lower}
+ \Prob[\chi'(H)>s]\ge \binom{\alpha}{j}p^j(1-p)^{\alpha-j}
+ \ge (\alpha p/j)^j(1-p)^\alpha.
+\end{equation}
+The second inequality follows from
+$\binom{\alpha}{j}=\prod_{i=0}^{j-1}(\alpha-i)/(j-i)\ge(\alpha/j)^j$.
+
+For the upper bound, fix an occurrence and condition on its sampled set
+$S$. An independent edge intersects $S$ with probability at most $m^2/k$,
+by taking a union bound over the $m$ vertices of $S$. If at least $r$ other
+occurrences intersect $S$, some $r$ of the $\alpha-1$ independent draws all
+intersect it. Greedy vertex colouring of the intersection graph uses at
+most its maximum degree plus one colour. Thus $\chi'(H)>s$ requires some
+occurrence with degree at least $r$. Taking a union bound over the
+occurrences gives
+\begin{equation}\label{eq:upper}
+ \Prob[\chi'(H)>s]\le \alpha\binom{\alpha-1}{r}(m^2/k)^r
+ \le \alpha\left(\frac{e\alpha m^2}{kr}\right)^r,
+\end{equation}
+where $e$ is the base of the natural logarithm and
+$r!\ge (r/e)^r$ follows by integrating $\ln x$ from $1$ to $r$.
+
+From~\eqref{eq:param}, $\alpha p\sim(\beta/3)t\ell$ and
+$\alpha m^2/k\sim(\beta/3)t\ell^2$, so that
+\begin{align*}
+ \log_2\frac{j}{\alpha p}&=c\ell-2\log_2\ell+O(1),\\
+ \log_2\frac{kr}{e\alpha m^2}&=c\ell-3\log_2\ell+O(1).
+\end{align*}
+Also $-\alpha\log_2(1-p)=O(\alpha p)=o(t^{1+c})$ because $p\to0$ and
+$\ell/t^c\to0$. The term $\log_2\alpha=O(\ell)$ in~\eqref{eq:upper} is
+$o(t^{1+c})$. Since both $j$ and $r$ are asymptotic to $a t^{1+c}/\ell$,
+the negative logarithms of the lower and upper bounds, divided by
+$t^{1+c}$, tend to the same value $ac$.
+\end{proof}
+
+\begin{corollary}\label{cor:quantile}
+For every fixed $c>0$ and $\beta>0$ let $Q(t)$ be the least nonnegative
+integer $q$ for which $\Prob[\chi'(H)>q]<2^{-t^{1+c}}$ under~\eqref{eq:param}.
+Then $Q(t)\sim t^{1+c}/(c\log_2t)$.
+\end{corollary}
+\begin{proof}
+For every fixed $0<a_-<1/c<a_+$, Theorem~\ref{thm:main} places the tail at
+$a_-t^{1+c}/\ell$ above $\eps$ and the tail at $a_+t^{1+c}/\ell$ below $\eps$
+eventually. Monotonicity bounds $Q(t)$ between the corresponding integer
+cutoffs, and $a_-$ and $a_+$ can approach $1/c$. In particular, $Q(t)/(t\ell)$
+tends to infinity. For example, $c=1$, $\beta=3$ and $t$ a power of two give
+integral source parameters and already refute the conjecture.
+\end{proof}
+
+\section{A finite lower bound and formal scope}
+For integers $0\le r\le\alpha$ and $1\le m\le k$, a prefix of $r$ copies of
+any fixed $m$-set has probability $\binom{k}{m}^{-r}$. Its occurrences
+pairwise intersect. Thus for real $x<r$,
+\begin{equation}\label{eq:prefix}
+ \Prob[\chi'(H)>x]\ge \binom{k}{m}^{-r}\ge k^{-mr},
+\end{equation}
+where the second inequality uses the map from each $m$-set to its ordered
+list of vertices. The empty prefix gives the same bound for $r=0$ and $x<0$.
+This supplies another route to the refutation. At $c=1$, $\beta=3$ and
+$t=2^b$, fix $C\ge0$ and take $r=\lfloor Ct b\rfloor+1$. Eventually
+$r\le\alpha$, and $mr\log_2 k=O(tb^3)=o(t^2)$, so~\eqref{eq:prefix} gives
+$\Prob[\chi'(H)>Ct b]>2^{-t^2}$.
+
+In the \href{https://github.com/the-omega-institute/trureturing/blob/c92a690a73c08944bb000152d391fbf022464a65/D5/S3/Combinatorics/Hypergraphs/LeeHhanChoKwonChromaticIndexTail.lean}{pinned Lean source},
+\texttt{result} proves the negation of the source conjecture. The declarations
+\texttt{tailProb\_ge\_fixed\_prefix\_ratio}, \texttt{ratio\_eq} and
+\texttt{fixed\_prefix\_prob\_lower} give the bounds in~\eqref{eq:prefix}.
+Theorem~\ref{thm:main} and Corollary~\ref{cor:quantile} have written proofs
+above. The accompanying finite checks compare exact binomial bounds with
+exhaustive colourings for small $H(k,m,\alpha)$.
+
+\begin{thebibliography}{9}
+\bibitem{LHCK}
+W.~Lee, M.~Hhan, G.~Y.~Cho and H.~Kwon,
+\emph{Shallow quantum circuit for generating extremely low-entangled
+approximate state designs}, arXiv:2507.17871v3 (24 December 2025),
+Supplemental Material \S4, pp.~17--18.
+\url{https://arxiv.org/abs/2507.17871v3}.
+Published as Phys. Rev. Lett. \textbf{136}, 150603 (2026),
+\href{https://doi.org/10.1103/p966-lcgs}{doi:10.1103/p966-lcgs}.
+
+\bibitem{KR}
+V.~Kurauskas and K.~Rybarczyk,
+\emph{On the chromatic index of random uniform hypergraphs},
+SIAM J. Discrete Math. \textbf{29}(1), 541--558 (2015), Theorem~1.2.
+\href{https://doi.org/10.1137/130942292}{doi:10.1137/130942292}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
